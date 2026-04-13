@@ -1,0 +1,6 @@
+app_name = "tesoreria_v2"
+app_title = "Tesoreria V2"
+app_publisher = "Fernando Lecina"
+app_description = "Panel de Tesoreria"
+app_email = "login@grupodalmata.com"
+app_license = "MIT"
