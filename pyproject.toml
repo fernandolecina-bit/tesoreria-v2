@@ -1,0 +1,15 @@
+[project]
+name = "tesoreria_v2"
+version = "0.0.1"
+description = "Panel de Tesoreria para Grupo Dalmata"
+authors = [{name = "Fernando Lecina", email = "login@grupodalmata.com"}]
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["flit_core >=3.4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0"
+erpnext = ">=15.0.0"
